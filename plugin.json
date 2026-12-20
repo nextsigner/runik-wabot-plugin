@@ -1,0 +1,6 @@
+{
+    "nombre": "runik-wabot-plugin",
+    "version": "1.0.0",
+    "modulo": "runik.Wabot",
+    "descripcion": "Puente con WhatsApp: mensajes, encuestas y votos de un grupo"
+}

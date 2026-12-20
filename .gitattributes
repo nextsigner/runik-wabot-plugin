@@ -1,0 +1,9 @@
+# No van en el zip que descarga Runik (solo hacen falta para compilar)
+/wabot export-ignore
+/src export-ignore
+/compilar.sh export-ignore
+/runik-wabot-plugin.pro export-ignore
+/.gitignore export-ignore
+/.gitattributes export-ignore
+*.so binary
+/bin/** binary
