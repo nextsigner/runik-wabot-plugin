@@ -95,3 +95,9 @@ abra, igual que hace Termux.
 ## Aviso
 
 No es la API oficial de WhatsApp: WhatsApp podría bloquear la cuenta que se usa.
+
+## Runik Linux
+
+También está compilado para Runik Linux (Alpine 3.24, `linux-x86_64`). Además de la librería, lleva el programa `bin/linux-x86_64/wabot`.
+
+Se compila dentro de Alpine 3.24 con `sh compilar_linux.sh`. No sirve para Ubuntu ni otras distribuciones con glibc.
